@@ -418,14 +418,14 @@ var LAST_WEEK=[['Monkfish',3,'kg','Filleted'],['Mussels (River Fowey, rope grown
 var todayIso=iso(TODAY);
 function O(cust,pc,items,note,id){return {id:id,cust:cust,pc:pc,day:todayIso,items:items.map(function(x){return {n:x[0],q:x[1],u:x[2],p:x[3]};}),note:note||'',fresh:false};}
 var ORDERS=[
- O('The Salty Biscuit','PL1',[['Monkfish',4,'kg','Filleted'],['Lemon Sole',3,'kg','Whole'],['Mussels (River Fowey, rope grown)',6,'kg','As it comes']],'Deliver to the back door','o1'),
- O('Captain Haddock\'s Table','PL4',[['Haddock',8,'kg','Filleted'],['Plaice',4,'kg','Pin-boned'],['8-16 Skinless Cod shatterpack',2,'box','As supplied']],'','o2'),
- O('The Wobbly Lobster','PL13',[['Lobster',3,'kg','Cooked'],['Scallops (local dredged)',2,'kg','As it comes'],['Oysters (Rivers Yealm or Teign)',24,'each','Shucked or picked']],'Oysters for a table of 12 on Saturday','o3'),
- O('Gull and Garnish','TQ8',[['Salcombe Smokies (Mackerel) x 3kg',2,'box','As supplied'],['600-800 Sea Bass',5,'kg','Portioned'],['Red Mullet',2,'kg','Whole']],'','o4'),
- O('Mr Mackerel\'s','TQ12',[['Haddock',10,'kg','Filleted'],['Whitebait',2,'box','As supplied'],['8-10 Skin on Plaice Fillets',1,'box','As supplied']],'Ring Dave on arrival','o5'),
- O('The Pretend Pier','EX1',[['Dover Sole',3,'kg','Skinned'],['Turbot',4,'kg','Portioned'],['Razor Clams',2,'kg','As it comes'],['100% White Handpicked Crabmeat x 454g',4,'each','As supplied']],'','o6'),
- O('Oyster Not-Really Bar','PL25',[['Oysters (Rivers Yealm or Teign)',48,'each','Shucked or picked'],['Crab',3,'kg','Cooked'],['Fresh Natural Smoked Haddock x 3kg',1,'box','As supplied']],'Delivery before 10am please','o7'),
- O('The Gilded Gurnard','PL3',[['Hake',6,'kg','Portioned'],['600-800 Gilt Head Bream',3,'kg','Whole']],'','o8')
+ O('The Barbican Bistro','PL1',[['Monkfish',4,'kg','Filleted'],['Lemon Sole',3,'kg','Whole'],['Mussels (River Fowey, rope grown)',6,'kg','As it comes']],'Deliver to the back door','o1'),
+ O('The Quayside Grill','PL4',[['Haddock',8,'kg','Filleted'],['Plaice',4,'kg','Pin-boned'],['8-16 Skinless Cod shatterpack',2,'box','As supplied']],'','o2'),
+ O('Yealm House','PL13',[['Lobster',3,'kg','Cooked'],['Scallops (local dredged)',2,'kg','As it comes'],['Oysters (Rivers Yealm or Teign)',24,'each','Shucked or picked']],'Oysters for a table of 12 on Saturday','o3'),
+ O('Salcombe Shed','TQ8',[['Salcombe Smokies (Mackerel) x 3kg',2,'box','As supplied'],['600-800 Sea Bass',5,'kg','Portioned'],['Red Mullet',2,'kg','Whole']],'','o4'),
+ O('The Harbour Chippy','TQ12',[['Haddock',10,'kg','Filleted'],['Whitebait',2,'box','As supplied'],['8-10 Skin on Plaice Fillets',1,'box','As supplied']],'Ring Dave on arrival','o5'),
+ O('Estuary Kitchen','EX1',[['Dover Sole',3,'kg','Skinned'],['Turbot',4,'kg','Portioned'],['Razor Clams',2,'kg','As it comes'],['100% White Handpicked Crabmeat x 454g',4,'each','As supplied']],'','o6'),
+ O('The Tidal Oyster Bar','PL25',[['Oysters (Rivers Yealm or Teign)',48,'each','Shucked or picked'],['Crab',3,'kg','Cooked'],['Fresh Natural Smoked Haddock x 3kg',1,'box','As supplied']],'Delivery before 10am please','o7'),
+ O('The Gurnard Room','PL3',[['Hake',6,'kg','Portioned'],['600-800 Gilt Head Bream',3,'kg','Whole']],'','o8')
 ];
 var ACCOUNTS=[{id:'a1',biz:'Nine Tides Kitchen',contact:'Priya, 07700 900456',pc:'EX4',status:'pending'},{id:'a2',biz:'The Barnacle Brasserie',contact:'Tom, 07700 900789',pc:'PL13',status:'pending'}];
 
