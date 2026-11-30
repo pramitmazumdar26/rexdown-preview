@@ -7,21 +7,20 @@
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
   --ink:#14103f; --indigo:#2f2483; --indigo-2:#3d31a0; --sky:#48c0ef; --sky-deep:#1b8fc0;
-  --foam:#f2f8fc; --line:#dde6ee; --mute:#5c6683; --white:#fff; --ok:#17805d; --warn:#b4570a;
+  --foam:#f2f8fc; --line:#e1e8ef; --mute:#5c6683; --white:#fff; --ok:#17805d; --warn:#b4570a;
   --serif:'Fraunces',Georgia,serif; --sans:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;
-  --r:14px;
 }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--foam);font-size:16px;line-height:1.5}
+body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--foam);font-size:17px;line-height:1.55}
 button,select,input,textarea{font:inherit;color:inherit}
 button{cursor:pointer}
 :focus-visible{outline:3px solid var(--sky);outline-offset:2px}
-h1,h2,h3{font-family:var(--serif);font-weight:600;margin:0;letter-spacing:-.01em;line-height:1.15}
+h1,h2,h3{font-family:var(--serif);font-weight:500;margin:0;letter-spacing:-.012em;line-height:1.15}
 .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
 [hidden]{display:none!important}
 
@@ -44,118 +43,170 @@ h1,h2,h3{font-family:var(--serif);font-weight:600;margin:0;letter-spacing:-.01em
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,16,63,.82) 0%,rgba(20,16,63,.55) 38%,rgba(20,16,63,0) 66%)}
 .hero .wrap{position:relative;z-index:1;padding-top:44px;padding-bottom:40px;width:100%}
 .hero h1{font-size:clamp(40px,10.5vw,76px);font-weight:500;max-width:11.5ch;letter-spacing:-.025em;line-height:1.02;text-shadow:0 2px 30px rgba(20,16,63,.35)}
-.hero p{margin:18px 0 26px;color:#e6e9fb;max-width:34ch;font-size:18px;line-height:1.5}
+.hero p{margin:18px 0 26px;color:#e6e9fb;max-width:34ch;font-size:19px;line-height:1.5}
 .hero .cta{display:inline-flex;width:auto;min-height:60px;padding:0 30px;background:var(--white);color:var(--indigo);font-size:18px;box-shadow:0 10px 30px rgba(20,16,63,.3)}
-.hero .cta:hover{background:var(--sky);color:var(--ink);transform:translateY(-1px)}
-.hero .cta svg{transition:transform .2s}.hero .cta:hover svg{transform:translateX(3px)}
-.band{position:relative;color:#fff;background:var(--ink);overflow:hidden;min-height:150px;display:flex;align-items:flex-end}
+.hero .cta:hover{background:var(--sky);color:var(--ink)}
+.band{position:relative;color:#fff;background:var(--ink);overflow:hidden;min-height:130px;display:flex;align-items:flex-end}
 .band img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 62%;opacity:.9}
 .band::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,16,63,.85),rgba(20,16,63,.25) 70%)}
-.band .wrap{position:relative;z-index:1;padding-top:26px;padding-bottom:22px;width:100%}
-.band h1{font-size:clamp(24px,6vw,40px);font-weight:500;line-height:1.1}
-.band p{margin:6px 0 0;color:#dfe3fa;font-size:15.5px}
+.band .wrap{position:relative;z-index:1;padding-top:24px;padding-bottom:20px;width:100%}
+.band h1{font-size:clamp(26px,6vw,40px);line-height:1.1}
+.band p{margin:6px 0 0;color:#dfe3fa;font-size:16px}
 .trust{background:var(--white);border-bottom:1px solid var(--line)}
 .trust ul{list-style:none;margin:0 auto;padding:0;max-width:1120px;display:grid;grid-template-columns:1fr}
 .trust li{display:flex;gap:14px;align-items:center;padding:16px 20px;border-top:1px solid var(--line);font-size:15px;line-height:1.35}
 .trust li:first-child{border-top:0}
 .trust b{display:block;font-family:var(--serif);font-weight:600;font-size:18px}
 .trust .ic{flex:none;width:44px;height:44px;border-radius:12px;background:var(--foam);display:grid;place-items:center;color:var(--indigo)}
-.how{padding:44px 0 8px;text-align:center}
-.how h2{font-size:clamp(28px,5vw,38px)}
-.how p{color:var(--mute);margin:10px auto 0;max-width:42ch}
 
-/* cards & forms */
-.card{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:0 18px 50px -24px rgba(20,16,63,.25)}
-label.f{display:block;font-weight:500;margin-bottom:16px}
-label.f span{display:block;margin-bottom:6px;font-size:15px}
-input[type=text],textarea,select{width:100%;border:1.5px solid #c6d2de;background:var(--white);border-radius:10px;padding:14px;min-height:52px;font-size:16px;transition:border-color .15s}
-input[type=text]:focus,textarea:focus,select:focus{border-color:var(--indigo);outline:none;box-shadow:0 0 0 3px rgba(72,192,239,.35)}
-textarea{min-height:88px;resize:vertical}
+/* what else we can take off your plate */
+.more{padding:56px 0 40px}
+.more h2{font-size:clamp(30px,5.5vw,42px);max-width:18ch}
+.more .lead{color:var(--mute);margin:12px 0 28px;max-width:46ch;font-size:18px}
+.auto{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr;column-gap:56px;max-width:1000px}
+.auto li{position:relative;padding:17px 0 17px 28px;border-top:1px solid var(--line);font-size:18px;line-height:1.45}
+.auto li::before{content:"";position:absolute;left:2px;top:27px;width:9px;height:9px;border-radius:50%;background:var(--sky)}
+.auto li:last-child{border-bottom:1px solid var(--line)}
+.built{margin:26px 0 0;font-family:var(--serif);font-size:19px;color:var(--indigo)}
+.close{background:var(--indigo);color:#fff;padding:44px 0;text-align:left}
+.close .wrap{display:flex;flex-direction:column;gap:18px;align-items:flex-start}
+.close h2{font-size:clamp(26px,5vw,34px)}
+.close .btn{width:auto;min-height:58px;padding:0 30px;background:var(--white);color:var(--indigo)}
+.close .btn:hover{background:var(--sky);color:var(--ink)}
+
+/* buttons, forms */
+label.f{display:block;font-weight:500;margin-bottom:18px}
+label.f span{display:block;margin-bottom:6px;font-size:15.5px}
+label.f em{font-style:normal;color:var(--mute);font-weight:400}
+input[type=text],input[type=tel],textarea,select{width:100%;border:1.5px solid #c6d2de;background:var(--white);border-radius:12px;padding:14px 16px;min-height:56px;font-size:17px;transition:border-color .15s}
+input:focus,textarea:focus,select:focus{border-color:var(--indigo);outline:none;box-shadow:0 0 0 3px rgba(72,192,239,.35)}
+textarea{min-height:92px;resize:vertical}
 select{appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' viewBox='0 0 14 9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%232f2483' stroke-width='2'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;padding-right:38px}
-.err{color:var(--warn);font-size:14px;margin:-8px 0 14px}
-.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:56px;border:0;border-radius:12px;background:var(--indigo);color:var(--white);font-weight:600;font-size:17px;padding:0 22px;transition:background .2s}
+.err{color:var(--warn);font-size:15px;margin:-6px 0 14px}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:58px;border:0;border-radius:14px;background:var(--indigo);color:var(--white);font-weight:600;font-size:17px;padding:0 22px;transition:background .2s,opacity .2s}
 .btn:hover{background:var(--indigo-2)}
+.btn[disabled]{opacity:.4;cursor:not-allowed}
 .btn.ghost{background:transparent;color:var(--indigo);border:1.5px solid var(--indigo)}
-.btn.ghost:hover{background:var(--foam)}
+.btn.ghost:hover{background:var(--white)}
 .btn.sky{background:var(--sky);color:var(--ink)}
 .btn.sky:hover{background:#6ccdf3}
-.btn.small{min-height:44px;font-size:15px;width:auto;padding:0 18px;border-radius:10px}
-.link{background:none;border:0;color:var(--indigo);text-decoration:underline;padding:10px 0;font-weight:500}
-.small-note{font-size:14px;color:var(--mute)}
+.btn.small{min-height:46px;font-size:15px;width:auto;padding:0 20px;border-radius:12px}
+.link{background:none;border:0;color:var(--indigo);text-decoration:underline;padding:10px 0;font-weight:500;font-size:16px}
+.small-note{font-size:14.5px;color:var(--mute)}
+.card{background:var(--white);border:1px solid var(--line);border-radius:20px;padding:26px;box-shadow:0 18px 50px -28px rgba(20,16,63,.25)}
 
-/* sign up */
-.signup{max-width:520px;margin:0 auto 64px;position:relative}
-.signup h2{font-size:30px;margin-bottom:4px}
-.signup .sub{color:var(--mute);margin:0 0 20px}
+/* sign-up wizard */
+.wiz{max-width:600px;margin:0 auto;padding:28px 20px 70px}
+.prog{display:flex;align-items:center;gap:14px;margin-bottom:22px}
+.prog .bars{display:flex;gap:6px;flex:1}
+.prog .bars i{flex:1;height:5px;border-radius:5px;background:#d3dde8;transition:background .3s}
+.prog .bars i.on{background:var(--indigo)}
+.prog span{font-size:14.5px;color:var(--mute);white-space:nowrap}
+.wiz h2{font-size:clamp(28px,6vw,34px);margin-bottom:6px}
+.wiz .sub{color:var(--mute);margin:0 0 22px}
+.back{background:none;border:0;color:var(--mute);padding:8px 0;margin:0 0 6px -2px;font-size:15px;min-height:40px}
+.back:hover{color:var(--indigo)}
+.res{list-style:none;margin:8px 0 0;padding:0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--white)}
+.res li+li{border-top:1px solid var(--line)}
+.res button{display:block;width:100%;text-align:left;background:none;border:0;padding:14px 16px}
+.res button:hover:not([disabled]){background:var(--foam)}
+.res button[disabled]{opacity:.5;cursor:default}
+.res b{display:block;font-weight:600;font-size:16px;letter-spacing:.01em}
+.res .n{display:block;font-size:14px;color:var(--indigo);margin-top:1px}
+.res .a{display:block;font-size:14px;color:var(--mute);margin-top:1px;line-height:1.4}
+.res .msg{padding:14px 16px;color:var(--mute);font-size:15px}
+.co{margin-top:18px;border-top:1px solid var(--line);padding-top:18px}
+.co h3{font-size:24px;margin-bottom:12px}
+.co dl{margin:0;display:grid;grid-template-columns:1fr;gap:12px}
+.co dt{font-size:13.5px;color:var(--mute)}
+.co dd{margin:1px 0 0;font-size:16.5px}
+.co .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ok{display:inline-block;color:var(--ok);font-weight:600}
+.ok::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--ok);margin-right:7px}
+.bad{color:var(--warn);font-weight:600}
+.chipset{display:flex;flex-wrap:wrap;gap:8px}
+.chipset button{min-height:48px;padding:0 18px;border:1.5px solid #c6d2de;background:var(--white);border-radius:99px;font-weight:500;font-size:16px;transition:all .15s}
+.chipset button[aria-pressed=true]{background:var(--indigo);border-color:var(--indigo);color:#fff}
+.fl{margin-bottom:22px}
+.fl>span{display:block;font-weight:500;margin-bottom:8px;font-size:15.5px}
+.fl>span em{font-style:normal;color:var(--mute);font-weight:400}
+.contract{border:1px solid var(--line);border-radius:16px;padding:22px;background:#fbfdff;margin-bottom:22px}
+.contract h3{font-size:21px;line-height:1.25}
+.contract .parties{color:var(--mute);font-size:15px;margin:8px 0 14px}
+.contract .ph{background:#fff6e8;border:1px solid #f2dcb4;color:#7b4a08;border-radius:10px;padding:10px 12px;font-size:14px;margin-bottom:14px}
+.contract ol{margin:0;padding:0;list-style:none}
+.contract li{padding:12px 0;border-top:1px solid var(--line);font-size:15.5px;line-height:1.5}
+.contract li b{display:block;font-size:15.5px}
+.contract li b i{font-style:normal;font-weight:500;font-size:12px;color:#7b4a08;background:#fff6e8;border-radius:99px;padding:1px 8px;margin-left:8px;vertical-align:1px}
+.agree{display:flex;gap:12px;align-items:flex-start;margin:4px 0 20px;font-size:16px;line-height:1.45}
+.agree input{width:24px;height:24px;flex:none;margin:1px 0 0;accent-color:var(--indigo)}
+.sig{font-family:var(--serif);font-style:italic;font-size:30px;color:var(--indigo);min-height:46px;padding:4px 2px;border-bottom:1.5px solid #c6d2de;margin:-8px 0 18px;overflow-wrap:anywhere}
+.sig:empty::before{content:"Your signature appears here";font-size:16px;font-style:normal;font-family:var(--sans);color:#9aa5bb}
+.hint{font-size:14.5px;color:var(--mute);text-align:center;margin:12px 0 0}
 
-/* order layout */
-.order{display:grid;gap:20px;padding-top:24px;padding-bottom:110px}
-.banner{display:flex;gap:10px;align-items:flex-start;background:#e8f6fc;border:1px solid #bfe6f6;border-radius:12px;padding:12px 14px;font-size:14.5px}
-.again{background:var(--indigo);color:#fff;border-radius:18px;padding:24px;display:grid;gap:14px;background-image:radial-gradient(circle at 100% 0,rgba(72,192,239,.28),transparent 55%)}
-.again h2{font-size:22px}
-.again ul{margin:0;padding:0;list-style:none;color:#d6dbf6;font-size:15px}
-.again .small-note{color:#aab3e6}
+/* ordering */
+.order>*{min-width:0}
+.order{display:grid;gap:24px;padding-top:22px;padding-bottom:110px}
+.okbar{display:flex;gap:12px;align-items:center;background:var(--white);border:1px solid #bfe6d8;border-left:4px solid var(--ok);border-radius:12px;padding:12px 14px;font-size:15.5px;margin-bottom:14px}
+.okbar .t{flex:none;width:30px;height:30px;border-radius:50%;background:var(--ok);display:grid;place-items:center}
+.okbar button{margin-left:auto;background:none;border:0;color:var(--mute);font-size:22px;line-height:1;padding:6px 8px}
+.again{background:var(--indigo);color:#fff;border-radius:20px;padding:24px;display:grid;gap:14px}
+.again h2{font-size:24px}
+.again ul{margin:0;padding:0;list-style:none;color:#d6dbf6;font-size:16px}
 .again li{padding:3px 0}
-.group{margin-top:8px}
-.group h2{font-size:28px;margin:30px 0 4px}
-.group .gnote{color:var(--mute);font-size:14.5px;margin:0 0 10px}
-.prod{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin-bottom:10px;transition:border-color .2s,box-shadow .2s,transform .2s}
-.prod:hover{box-shadow:0 6px 22px rgba(20,16,63,.07)}
-.prod.pop{animation:pop .38s cubic-bezier(.2,.9,.3,1.3)}
-@keyframes pop{0%{transform:scale(.98)}60%{transform:scale(1.015)}100%{transform:scale(1)}}
+.again .small-note{color:#b7bfea;margin:4px 0 0}
+.egnote{margin:16px 0 0;color:var(--mute);font-size:15px}
+.group{scroll-margin-top:64px;margin-top:6px}
+.group h2{font-size:30px;margin:34px 0 2px}
+.group .gnote{color:var(--mute);font-size:15px;margin:0 0 6px}
+.prod{padding:20px 0;border-bottom:1px solid var(--line);scroll-margin:70px 0 90px}
+.prod .row{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.prod .nm{font-weight:600;font-size:18.5px;line-height:1.3}
+.prod .dt{font-size:15px;color:var(--mute);margin-top:2px;line-height:1.4}
+.prod .pr{font-size:13.5px;color:#7b86a2;margin-top:3px}
+.prod.pop{animation:pop .35s ease}
+@keyframes pop{0%{transform:scale(.99)}50%{transform:scale(1.01)}100%{transform:scale(1)}}
+.add{flex:none;min-width:88px;min-height:48px;border-radius:99px;border:1.5px solid var(--indigo);background:var(--white);color:var(--indigo);font-weight:600;font-size:16px;transition:background .15s,color .15s}
+.add:hover{background:var(--indigo);color:#fff}
+.step{flex:none;display:flex;align-items:center;border-radius:99px;background:var(--indigo);color:#fff;overflow:hidden}
+.step button{width:48px;height:48px;border:0;background:transparent;font-size:24px;color:#fff;font-weight:400}
+.step button:hover{background:var(--indigo-2)}
+.step output{min-width:62px;text-align:center;font-weight:600;font-size:16px}
+.prep{display:flex;align-items:center;gap:12px;margin-top:14px}
+.prep span{font-size:14.5px;color:var(--mute);flex:none}
+.prep select{min-height:46px;padding:8px 36px 8px 14px;border-radius:10px;font-size:16px}
+.chips{position:sticky;top:0;z-index:15;display:flex;gap:8px;overflow-x:auto;padding:10px 0;margin:20px 0 0;background:var(--foam);scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chips a{flex:none;padding:10px 18px;border-radius:99px;background:var(--white);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:500;font-size:15.5px;transition:background .2s,color .2s}
+.chips a:hover{background:var(--indigo);color:#fff;border-color:var(--indigo)}
+.side{display:grid;gap:16px;align-content:start;scroll-margin-top:12px}
+.side h2{font-size:23px;margin-bottom:12px}
+.days{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:8px}
+.days button{min-height:58px;border:1.5px solid #c6d2de;background:var(--white);border-radius:12px;padding:6px;font-weight:500;line-height:1.25;transition:all .15s}
+.days button small{display:block;font-size:13px;color:var(--mute);font-weight:400}
+.days button[aria-pressed=true]{background:var(--indigo);border-color:var(--indigo);color:#fff}
+.days button[aria-pressed=true] small{color:#c8cdf0}
+.sumlist{margin:0 0 16px;padding:0;list-style:none;font-size:16px}
+.sumlist li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--line)}
+.sumlist li span:last-child{color:var(--mute);white-space:nowrap;font-size:14.5px;text-align:right}
 .sumlist li.flash{animation:flash 1s ease-out}
 @keyframes flash{0%{background:#d6f0fb}100%{background:transparent}}
+.empty{color:var(--mute);font-size:15.5px;margin:0 0 16px}
+.sticky{position:fixed;left:0;right:0;bottom:0;background:var(--white);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom));z-index:20;display:flex;gap:12px;align-items:center;justify-content:space-between}
+.sticky .t{font-weight:600}
+.sticky .btn{width:auto;min-height:50px;white-space:nowrap}
 .bump{animation:bump .35s ease}
-@keyframes bump{40%{transform:scale(1.08)}}
+@keyframes bump{40%{transform:scale(1.06)}}
+.sending{pointer-events:none;background:var(--indigo-2)!important}
+.spin{width:20px;height:20px;border:3px solid rgba(255,255,255,.35);border-top-color:#fff;border-radius:50%;animation:sp .7s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
 .draw{stroke-dasharray:30;stroke-dashoffset:30;animation:draw .6s .15s ease forwards}
 @keyframes draw{to{stroke-dashoffset:0}}
 .rise{animation:rise .5s ease both}
 @keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
-.sending{pointer-events:none;background:var(--indigo-2)!important}
-.spin{width:20px;height:20px;border:3px solid rgba(255,255,255,.35);border-top-color:#fff;border-radius:50%;animation:sp .7s linear infinite}
-@keyframes sp{to{transform:rotate(360deg)}}
-.prod.on{border-color:var(--indigo);box-shadow:0 0 0 1px var(--indigo)}
-.prod .row{display:flex;align-items:center;justify-content:space-between;gap:12px}
-.prod .lead{display:flex;gap:14px;align-items:center;min-width:0}
-.prod .ico{flex:none;width:46px;height:46px;border-radius:12px;background:var(--foam);color:var(--indigo);display:grid;place-items:center;transition:background .25s,color .25s}
-.prod.on .ico{background:var(--indigo);color:#fff}
-.prod .nm{font-weight:600;line-height:1.3}
-.prod .meta{font-size:13.5px;color:var(--mute)}
-.prod .meta b{font-weight:400;color:var(--mute)}
-.chips{position:sticky;top:0;z-index:15;display:flex;gap:8px;overflow-x:auto;padding:10px 0;margin:18px 0 0;background:var(--foam);scrollbar-width:none}
-.chips::-webkit-scrollbar{display:none}
-.chips a{flex:none;padding:10px 18px;border-radius:99px;background:var(--white);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:500;font-size:15px;transition:background .2s,color .2s}
-.chips a:hover,.chips a.cur{background:var(--indigo);color:#fff;border-color:var(--indigo)}
-.group{scroll-margin-top:64px}
-.prod,.acc,.ord,.side{scroll-margin:70px 0 90px}
-.add{min-width:84px;min-height:46px;border-radius:10px;border:1.5px solid var(--indigo);background:var(--white);color:var(--indigo);font-weight:600;transition:background .15s,color .15s}
-.add:hover{background:var(--indigo);color:#fff}
-.step{display:flex;align-items:center;border:1.5px solid var(--indigo);border-radius:10px;overflow:hidden;background:var(--white)}
-.step button{width:46px;height:46px;border:0;background:var(--foam);font-size:22px;color:var(--indigo);font-weight:500}
-.step button:hover{background:#dff0f9}
-.step output{min-width:44px;text-align:center;font-weight:600;font-size:17px}
-.opts{display:grid;grid-template-columns:110px 1fr;gap:10px;margin-top:12px}
-.opts select{min-height:48px;padding:10px 36px 10px 12px}
-.opts .lab{grid-column:1/-1;font-size:13.5px;color:var(--mute);margin:0 0 -4px}
-
-.side{display:grid;gap:16px;align-content:start}
-.side h2{font-size:22px;margin-bottom:12px}
-.days{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:6px}
-.days button{min-height:56px;border:1.5px solid #c6d2de;background:var(--white);border-radius:10px;padding:6px;font-weight:500;line-height:1.25;transition:all .15s}
-.days button small{display:block;font-size:12.5px;color:var(--mute);font-weight:400}
-.days button[aria-pressed=true]{background:var(--indigo);border-color:var(--indigo);color:#fff}
-.days button[aria-pressed=true] small{color:#c8cdf0}
-.sumlist{margin:0 0 14px;padding:0;list-style:none;font-size:15px}
-.sumlist li{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-bottom:1px dashed var(--line)}
-.sumlist li span:last-child{color:var(--mute);white-space:nowrap;font-size:13.5px;text-align:right}
-.empty{color:var(--mute);font-size:15px;margin:0 0 14px}
-
-.sticky{position:fixed;left:0;right:0;bottom:0;background:var(--white);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom));z-index:20;display:flex;gap:12px;align-items:center;justify-content:space-between}
-.sticky .t{font-weight:600}
-.sticky .btn{width:auto;min-height:50px}
 
 /* confirm */
-.confirm{max-width:560px;margin:36px auto 60px;position:relative;text-align:left}
+.confirm{max-width:560px;margin:36px auto 60px}
 .tick{width:58px;height:58px;border-radius:50%;background:var(--sky);display:grid;place-items:center;margin-bottom:16px}
 .confirm h2{font-size:30px;margin-bottom:8px}
 .confirm .ref{color:var(--mute);margin:0 0 18px}
@@ -163,21 +214,21 @@ select{appearance:none;-webkit-appearance:none;background-image:url("data:image/
 /* Rex Down view */
 .rd{padding-top:24px;padding-bottom:60px;display:grid;gap:22px}
 .rd-head{display:flex;flex-wrap:wrap;gap:12px;align-items:end;justify-content:space-between}
-.rd-head h1{font-size:clamp(28px,5vw,38px)}
+.rd-head h1{font-size:clamp(30px,5vw,40px)}
 .rd-head .tools{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 .rd-head select{width:auto;min-width:190px;min-height:48px}
 .run{margin-bottom:22px}
-.run h3{font-size:20px;display:flex;align-items:baseline;gap:10px;margin-bottom:10px}
+.run h3{font-size:21px;display:flex;align-items:baseline;gap:10px;margin-bottom:10px}
 .run h3 small{font-family:var(--sans);font-size:14px;font-weight:400;color:var(--mute)}
 .ord{background:var(--white);border:1px solid var(--line);border-left:4px solid var(--sky);border-radius:12px;padding:14px 16px;margin-bottom:10px}
 .ord .who{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-weight:600}
 .ord .who span{font-weight:400;color:var(--mute);font-size:14px}
-.ord ul{list-style:none;margin:8px 0 0;padding:0;font-size:15px}
+.ord ul{list-style:none;margin:8px 0 0;padding:0;font-size:15.5px}
 .ord li{padding:3px 0}
 .ord li i{font-style:normal;color:var(--sky-deep);font-weight:500}
-.ord .nt{margin-top:8px;padding:8px 10px;background:var(--foam);border-radius:8px;font-size:14px}
+.ord .nt{margin-top:8px;padding:8px 10px;background:var(--foam);border-radius:8px;font-size:14.5px}
 .new{display:inline-block;background:var(--sky);color:var(--ink);border-radius:99px;font-size:12px;font-weight:600;padding:2px 9px;margin-left:8px;vertical-align:2px}
-.pick table{width:100%;border-collapse:collapse;font-size:15px}
+.pick table{width:100%;border-collapse:collapse;font-size:15.5px}
 .pick th{text-align:left;font-weight:500;color:var(--mute);font-size:13.5px;padding:6px 0;border-bottom:1.5px solid var(--line)}
 .pick td{padding:9px 0;border-bottom:1px solid var(--line);vertical-align:top}
 .pick td:nth-child(3),.pick th:nth-child(3){font-weight:600;white-space:nowrap;text-align:right;padding-left:12px}
@@ -185,13 +236,14 @@ select{appearance:none;-webkit-appearance:none;background-image:url("data:image/
 .pick td.chk{width:34px}
 .pick input[type=checkbox]{width:22px;height:22px;accent-color:var(--indigo)}
 .pick tr.done td:nth-child(2),.pick tr.done td:nth-child(3){opacity:.45;text-decoration:line-through}
-.acc{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.acc{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}
 .acc:last-child{border:0}
-.acc b{display:block}
-.acc span{font-size:14px;color:var(--mute)}
+.acc b{display:block;font-size:17px}
+.acc>div>span{display:block;font-size:14.5px;color:var(--mute);line-height:1.45}
+.acc>div>.co-no{color:var(--indigo);font-weight:500}
 .approved{color:var(--ok);font-weight:600;white-space:nowrap}
 .rd-grid{display:grid;gap:22px}
-.rd h2{font-size:22px;margin-bottom:12px}
+.rd h2{font-size:23px;margin-bottom:12px}
 
 footer{padding:26px 0 40px;color:var(--mute);font-size:14px;text-align:center}
 .printonly{display:none}
@@ -202,11 +254,18 @@ footer{padding:26px 0 40px;color:var(--mute);font-size:14px;text-align:center}
   .side{position:sticky;top:16px}
   .sticky{display:none}
   .rd-grid{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);align-items:start}
-  .hero h1{max-width:14ch}.hero{min-height:680px;align-items:center}.hero .wrap{padding-top:60px;padding-bottom:90px}.hero img.ph{object-position:50% 50%}.hero::after{background:linear-gradient(90deg,rgba(20,16,63,.8) 0%,rgba(20,16,63,.45) 38%,rgba(20,16,63,0) 62%)}.trust ul{grid-template-columns:repeat(3,1fr)}.trust li{border-top:0;border-left:1px solid var(--line);padding:22px 24px}.trust li:first-child{border-left:0}.band{min-height:190px}
+  .hero h1{max-width:14ch}.hero{min-height:680px;align-items:center}.hero .wrap{padding-top:60px;padding-bottom:90px}.hero img.ph{object-position:50% 50%}.hero::after{background:linear-gradient(90deg,rgba(20,16,63,.8) 0%,rgba(20,16,63,.45) 38%,rgba(20,16,63,0) 62%)}
+  .trust ul{grid-template-columns:repeat(3,1fr)}.trust li{border-top:0;border-left:1px solid var(--line);padding:22px 24px}.trust li:first-child{border-left:0}
+  .band{min-height:170px}
   .top .wrap{height:88px}.top img{height:62px}
+  .auto{grid-template-columns:1fr 1fr}
+  .auto li:nth-last-child(2){border-bottom:1px solid var(--line)}
+  .more{padding:76px 0 56px}
+  .close .wrap{flex-direction:row;align-items:center;justify-content:space-between}
+  .wiz{padding-top:44px}
 }
-@media (max-width:380px){ .opts{grid-template-columns:1fr} .prod .row{align-items:flex-start} }
-@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+@media (max-width:380px){ .prod .row{align-items:flex-start} .step output{min-width:50px} }
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.draw{stroke-dashoffset:0}}
 
 @media print{
   body{background:#fff;font-size:12pt}
@@ -216,7 +275,7 @@ footer{padding:26px 0 40px;color:var(--mute);font-size:14px;text-align:center}
   .rd{padding-top:10px}
   .rd-grid{display:block}
   .card{border:0;padding:0}
-  .ord,.prod{break-inside:avoid}
+  .ord{break-inside:avoid}
   .run{break-inside:avoid-page}
   .pick{break-before:page}
   .pick input[type=checkbox]{appearance:none;border:1.5px solid #000;border-radius:3px}
@@ -247,14 +306,14 @@ footer{padding:26px 0 40px;color:var(--mute);font-size:14px;text-align:center}
 <!-- ============ CHEF VIEW ============ -->
 <section id="chef">
 
-  <!-- step 1: open account -->
-  <div id="sSignup">
+  <!-- landing -->
+  <div id="sLand">
     <section class="hero">
       <img class="ph" src="hero.jpg" alt="Fresh mackerel, sea bass, lemon sole and lobster on crushed ice at a Devon harbour at dawn" fetchpriority="high">
       <div class="wrap">
         <h1>Order from Rex Down in under a minute</h1>
         <p>Over 50 years on the Fish Quay at Sutton Harbour. Fresh fish and shellfish, to your kitchen door.</p>
-        <button class="btn cta" type="button" id="heroCta">Open a trade account <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        <button class="btn cta" type="button" id="heroCta">Open a trade account</button>
       </div>
     </section>
     <div class="trust"><ul>
@@ -262,31 +321,115 @@ footer{padding:26px 0 40px;color:var(--mute);font-size:14px;text-align:center}
       <li><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8h11v8H2zM13 11h4l3 3v2h-7"/><circle cx="6" cy="17.5" r="1.6"/><circle cx="16.5" cy="17.5" r="1.6"/></svg></span><div><b>Six days a week</b>Delivering across Devon and Cornwall</div></li>
       <li><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.4 6.8 19.2l1-5.9L3.5 9.2l5.9-.8z"/></svg></span><div><b>Taste of the West</b>Part of an award-winning group</div></li>
     </ul></div>
-    <div class="wrap">
-      <div class="how"><h2>Three fields, then you are ordering</h2><p>No forms to print and no call to make. Rex Down approves your account while you order.</p></div>
-      <form class="card signup" id="signupForm" novalidate style="margin-top:28px">
-        <h2>Open a trade account</h2>
-        <p class="sub">Takes under a minute. You can start ordering straight away.</p>
-        <label class="f"><span>Business name</span><input type="text" id="fBiz" autocomplete="organization" placeholder="e.g. The Harbour Kitchen"></label>
-        <label class="f"><span>Your name and mobile</span><input type="text" id="fContact" autocomplete="name" placeholder="e.g. Sam, 07700 900123"></label>
-        <label class="f"><span>Delivery postcode</span><input type="text" id="fPost" autocomplete="postal-code" placeholder="e.g. PL4 0LH" maxlength="9"></label>
-        <div class="err" id="signupErr" role="alert" hidden></div>
-        <button class="btn" type="submit">Open account and start ordering</button>
-        <p class="small-note" style="margin:14px 0 0">Already trade with Rex Down? <button type="button" class="link" id="demoReturning" style="padding:0">Try it as a returning kitchen</button></p>
-      </form>
+
+    <section class="more">
+      <div class="wrap">
+        <h2>What else we can take off your plate</h2>
+        <p class="lead">Ordering is the start. Titan Studio can build any of these for Rex Down.</p>
+        <ul class="auto">
+          <li>Orders from WhatsApp, email, phone and voicemail read onto one list. Nobody types an order again.</li>
+          <li>Each morning's prices updated from the market cost, using your own pricing rules.</li>
+          <li>"Today's landings" sent to chefs on WhatsApp, so they order what came in.</li>
+          <li>Picking sheets and delivery runs planned in seconds, with navigation for the driver.</li>
+          <li>Proof of delivery on the driver's phone - photo, signature and weight - even when no one is in.</li>
+          <li>Invoices raised from what was actually delivered, and late payers chased for you.</li>
+          <li>Xero kept in step both ways.</li>
+          <li>An assistant that flags customers going quiet and suggests what to offer them.</li>
+        </ul>
+        <p class="built">Built by Titan Studio - the team behind Market Run for RKB Fruit &amp; Veg.</p>
+      </div>
+    </section>
+    <section class="close"><div class="wrap"><h2>Three steps. One signature.</h2><button class="btn" type="button" id="closeCta">Open a trade account</button></div></section>
+  </div>
+
+  <!-- sign-up wizard -->
+  <div id="sWiz" hidden>
+    <div class="wiz">
+      <div class="prog" aria-live="polite"><div class="bars"><i class="on"></i><i></i><i></i></div><span id="progT">Step 1 of 3</span></div>
+
+      <!-- step 1 -->
+      <div id="w1">
+        <h2>Find your business</h2>
+        <p class="sub">We pull your details from Companies House, so you do not have to type them.</p>
+        <div id="w1search">
+          <label class="f"><span>Start typing your company name</span><input type="text" id="coQ" autocomplete="off" placeholder="e.g. The Harbour Kitchen Ltd" aria-controls="coRes"></label>
+          <ul class="res" id="coRes" hidden></ul>
+          <div class="co" id="coCard" hidden>
+            <h3 id="coName"></h3>
+            <dl>
+              <div class="two"><div><dt>Company number</dt><dd id="coNo"></dd></div><div><dt>Status</dt><dd id="coSt"></dd></div></div>
+              <div><dt>Incorporated</dt><dd id="coInc"></dd></div>
+              <div><dt>Registered office</dt><dd id="coAddr"></dd></div>
+            </dl>
+            <div style="display:grid;gap:6px;margin-top:20px">
+              <button class="btn" type="button" id="w1next">This is my business</button>
+              <button class="link" type="button" id="coClear">Not this one? Search again</button>
+            </div>
+          </div>
+          <p class="small-note" style="margin:16px 0 0" id="manualLink"><button type="button" class="link" id="toManual" style="padding:0">Not a limited company? Enter details manually</button></p>
+        </div>
+        <div id="w1manual" hidden>
+          <label class="f"><span>Business name</span><input type="text" id="mBiz" autocomplete="organization" placeholder="e.g. The Harbour Kitchen"></label>
+          <label class="f"><span>Your name</span><input type="text" id="mName" autocomplete="name" placeholder="e.g. Sam Carter"></label>
+          <label class="f"><span>Business address</span><textarea id="mAddr" autocomplete="street-address" placeholder="Street, town and postcode"></textarea></label>
+          <div class="err" id="mErr" role="alert" hidden></div>
+          <button class="btn" type="button" id="mNext">Continue</button>
+          <p class="small-note" style="margin:10px 0 0"><button type="button" class="link" id="toSearch" style="padding:0">Search Companies House instead</button></p>
+        </div>
+        <p class="small-note" style="margin:26px 0 0;border-top:1px solid var(--line);padding-top:16px">Already trade with Rex Down? <button type="button" class="link" id="demoReturning" style="padding:0">Try it as a returning kitchen</button></p>
+      </div>
+
+      <!-- step 2 -->
+      <div id="w2" hidden>
+        <button class="back" type="button" data-back="1">Back</button>
+        <h2>Your kitchen</h2>
+        <p class="sub" id="w2sub">A few details so Rex Down can deliver.</p>
+        <label class="f"><span>Your name</span><input type="text" id="kName" autocomplete="name" placeholder="e.g. Sam Carter"></label>
+        <label class="f"><span>Mobile</span><input type="tel" id="kMob" autocomplete="tel" inputmode="tel" placeholder="e.g. 07700 900123"></label>
+        <label class="f"><span>Delivery address <em>(change it if it is not the registered office)</em></span><textarea id="kAddr" autocomplete="street-address"></textarea></label>
+        <div class="fl"><span>Days you usually want delivery</span><div class="chipset" id="kDays"></div></div>
+        <div class="fl"><span>What you mainly buy</span><div class="chipset" id="kBuys"></div></div>
+        <label class="f"><span>Roughly what you spend a week</span><select id="kSpend"><option value="">Choose a range</option><option>Under £250</option><option>£250 to £500</option><option>£500 to £1,000</option><option>£1,000 to £2,500</option><option>Over £2,500</option></select></label>
+        <div class="err" id="kErr" role="alert" hidden></div>
+        <button class="btn" type="button" id="w2next">Continue</button>
+      </div>
+
+      <!-- step 3 -->
+      <div id="w3" hidden>
+        <button class="back" type="button" data-back="2">Back</button>
+        <h2>Sign your trade agreement</h2>
+        <p class="sub">Read it through, sign once, and your account opens the moment you do.</p>
+        <div class="contract">
+          <h3>Rex Down trade account agreement (placeholder - your own terms go here)</h3>
+          <p class="parties" id="parties"></p>
+          <div class="ph">Placeholder wording for this mock-up. Rex Down replaces every clause with its own terms.</div>
+          <ol>
+            <li><b>Account terms <i>Placeholder</i></b>Cash on delivery to start. Credit is subject to status and agreed in writing.</li>
+            <li><b>Ordering <i>Placeholder</i></b>Orders must reach Rex Down by the ordering cut-off, which Rex Down sets.</li>
+            <li><b>Delivery <i>Placeholder</i></b>Delivery across Devon and Cornwall, Monday to Saturday.</li>
+            <li><b>Quality and returns <i>Placeholder</i></b>Check your order at delivery and tell the driver about any problem there and then.</li>
+            <li><b>Prices <i>Placeholder</i></b>Prices follow the market and are confirmed on the invoice.</li>
+          </ol>
+        </div>
+        <label class="f"><span>Type your full name to sign</span><input type="text" id="sName" autocomplete="name" placeholder="e.g. Sam Carter"></label>
+        <div class="sig" id="sigPrev" aria-hidden="true"></div>
+        <label class="agree"><input type="checkbox" id="sAgree"><span>I agree to this trade account agreement for <b id="agreeCo"></b>.</span></label>
+        <div class="err" id="sErr" role="alert" hidden></div>
+        <button class="btn" type="button" id="signBtn" disabled>Sign and open my account</button>
+        <p class="hint" id="signHint">Type your name and tick the box to sign.</p>
+      </div>
     </div>
   </div>
 
-  <!-- step 2: ordering -->
+  <!-- ordering -->
   <div id="sOrder" hidden>
-    <section class="band"><img src="hero.jpg" alt=""><div class="wrap"><h1 id="orderH"></h1><p>Ordering as a Rex Down trade customer. Pick what you need, we do the rest.</p></div></section>
+    <section class="band"><img src="hero.jpg" alt=""><div class="wrap"><h1 id="orderH"></h1><p>Prices are examples, set by you.</p></div></section>
     <div class="wrap order">
       <div class="main">
-        <div class="banner" id="pendingBanner"><span>Your account is with Rex Down for a quick check. You can order now.</span></div>
-        <div class="banner" style="margin-top:10px"><span>Prices are examples, set by you. Products are from your range.</span></div>
+        <div class="okbar" id="okBar" hidden><span class="t" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span id="okTxt"></span><button type="button" id="okClose" aria-label="Close">&times;</button></div>
 
-        <div class="again" style="margin-top:16px" id="againCard">
-          <div><h2>Order again</h2><p class="small-note" style="margin:4px 0 0">Last week's order (example), ready in one tap.</p></div>
+        <div class="again" id="againCard">
+          <div><h2>Order again</h2><p class="small-note">Last week's order (example), ready in one tap.</p></div>
           <ul id="againList"></ul>
           <button class="btn sky" id="againBtn" type="button">Order the same again</button>
         </div>
@@ -298,10 +441,10 @@ footer{padding:26px 0 40px;color:var(--mute);font-size:14px;text-align:center}
         <div class="card">
           <h2>Your order</h2>
           <div id="sum"></div>
-          <h2 style="font-size:19px;margin-top:6px">Delivery day</h2>
+          <h2 style="font-size:20px;margin-top:6px">Delivery day</h2>
           <div class="days" id="days"></div>
-          <p class="small-note" style="margin:6px 0 16px">Order by [your cut-off] for next-day delivery.</p>
-          <label class="f"><span>Note for the team (optional)</span><textarea id="note" placeholder="e.g. Back door, chef in from 7am"></textarea></label>
+          <p class="small-note" style="margin:6px 0 18px">Order by [your cut-off] for next-day delivery.</p>
+          <label class="f"><span>Note for the team <em>(optional)</em></span><textarea id="note" placeholder="e.g. Back door, chef in from 7am"></textarea></label>
           <div class="err" id="sendErr" role="alert" hidden></div>
           <button class="btn" id="sendBtn" type="button">Send order</button>
           <p class="small-note" style="margin:12px 0 0;text-align:center" id="delivTo"></p>
@@ -314,7 +457,7 @@ footer{padding:26px 0 40px;color:var(--mute);font-size:14px;text-align:center}
     </div>
   </div>
 
-  <!-- step 3: confirmation -->
+  <!-- confirmation -->
   <div id="sDone" hidden>
     <section class="band"><img src="hero.jpg" alt=""><div class="wrap"><h1>Order sent.</h1><p>Nothing more to do. It lands on the Rex Down picking list.</p></div></section>
     <div class="wrap">
@@ -370,7 +513,7 @@ var FRESH_PREP=['As it comes','Whole','Filleted','Pin-boned','Portioned','Skinne
 var SHELL_PREP=['As it comes','Cooked','Shucked or picked'];
 var AS_IS=['As supplied'];
 var GROUPS=[
- {id:'fresh',name:'Fresh fish',note:'Prepared as you like it.',prep:FRESH_PREP,items:[
+ {id:'fresh',name:'Fresh fish',note:'',prep:FRESH_PREP,items:[
   ['Monkfish','kg',22],['Lemon Sole','kg',24],['Dover Sole','kg',34],['Turbot','kg',28],['Brill','kg',24],
   ['John Dory','kg',26],['Red Mullet','kg',19],['Hake','kg',13],['Haddock','kg',11],['Plaice','kg',12],['Pollack','kg',11],
   ['400-600 Sea Bass','kg',16],['600-800 Sea Bass','kg',17],['600-800 Gilt Head Bream','kg',14],['Skate Wings','kg',15],['Salmon Fillets','kg',15]]},
@@ -386,7 +529,11 @@ var GROUPS=[
   ['Argentinian Red Prawns 20/30 (Peeled deveined)','box',46],['Whole Baby Squid (Californian Calamari)','box',33],
   ['Tuna Steaks 6-8oz','box',58],['Swordfish Steaks 6-8oz','box',54],['Whitebait','box',24]]}
 ];
-var P={}; GROUPS.forEach(function(g){g.items.forEach(function(it,i){var id=g.id+i;P[id]={id:id,g:g,name:it[0],unit:it[1],price:it[2],tag:it[3]||''};});});
+var P={}; GROUPS.forEach(function(g){g.items.forEach(function(it,i){
+  var id=g.id+i,full=it[0],m=full.match(/^(.*?)\s*\((.*)\)\s*(.*)$/),nm=full,dt='';
+  if(m){nm=(m[1]+' '+m[3]).trim();dt=m[2].charAt(0).toUpperCase()+m[2].slice(1);}
+  if(it[3])dt=dt?dt+'. '+it[3]:it[3];
+  P[id]={id:id,g:g,name:full,disp:nm,detail:dt,unit:it[1],price:it[2]};});});
 function byName(n){for(var k in P)if(P[k].name===n)return P[k];}
 
 var RUNS=['Plymouth','Looe','Salcombe','Newton Abbot','Exeter','St Austell','Other (to confirm)'];
@@ -402,6 +549,7 @@ function runFor(pc){
   return 'Other (to confirm)';
 }
 function outward(pc){var t=(pc||'').toUpperCase().trim();if(/\s/.test(t))return t.split(/\s+/)[0];var a=t.replace(/\s/g,'');if(a.length>4&&/\d[A-Z]{2}$/.test(a))a=a.slice(0,-3);return a;}
+function findPc(addr){var m=(addr||'').toUpperCase().match(/[A-Z]{1,2}\d[A-Z\d]?\s*\d[A-Z]{2}/);return m?m[0]:'';}
 
 /* ---------- dates ---------- */
 var DN=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],MN=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
@@ -413,7 +561,7 @@ var DAYS=nextDays(6);
 function dayFromIso(s){var p=s.split('-');return new Date(+p[0],+p[1]-1,+p[2],12);}
 
 /* ---------- state ---------- */
-var S={account:null,cart:{},day:iso(DAYS[0]),view:'chef',step:'signup'};
+var S={account:null,cart:{},day:iso(DAYS[0]),view:'chef',step:'land',co:null,manual:false,kDays:[],kBuys:[]};
 var LAST_WEEK=[['Monkfish',3,'kg','Filleted'],['Mussels (River Fowey, rope grown)',5,'kg','As it comes'],['Salcombe Smokies (Mackerel) x 3kg',1,'box','As supplied'],['Scallops (local dredged)',2,'kg','As it comes']];
 var todayIso=iso(TODAY);
 function O(cust,pc,items,note,id){return {id:id,cust:cust,pc:pc,day:todayIso,items:items.map(function(x){return {n:x[0],q:x[1],u:x[2],p:x[3]};}),note:note||'',fresh:false};}
@@ -427,15 +575,18 @@ var ORDERS=[
  O('The Tidal Oyster Bar','PL25',[['Oysters (Rivers Yealm or Teign)',48,'each','Shucked or picked'],['Crab',3,'kg','Cooked'],['Fresh Natural Smoked Haddock x 3kg',1,'box','As supplied']],'Delivery before 10am please','o7'),
  O('The Gurnard Room','PL3',[['Hake',6,'kg','Portioned'],['600-800 Gilt Head Bream',3,'kg','Whole']],'','o8')
 ];
-var ACCOUNTS=[{id:'a1',biz:'Nine Tides Kitchen',contact:'Priya, 07700 900456',pc:'EX4',status:'pending'},{id:'a2',biz:'The Barnacle Brasserie',contact:'Tom, 07700 900789',pc:'PL13',status:'pending'}];
+var ACCOUNTS=[
+ {id:'a1',biz:'Nine Tides Kitchen',number:'01234567',contact:'Priya',mobile:'07700 900456',pc:'EX4',signedBy:'Priya Nair',signedAt:'Yesterday',status:'pending'},
+ {id:'a2',biz:'The Barnacle Brasserie',number:'07654321',contact:'Tom',mobile:'07700 900789',pc:'PL13',signedBy:'Tom Hale',signedAt:'Yesterday',status:'pending'}];
 
 /* ---------- helpers ---------- */
 function $(id){return document.getElementById(id);}
-function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
 function fmtQ(q){return (Math.round(q*10)/10).toString();}
 function money(p,u){return '£'+(p%1?p.toFixed(2):p.toFixed(0))+' / '+u;}
 function cartItems(){return Object.keys(S.cart).filter(function(k){return S.cart[k].q>0;}).map(function(k){return S.cart[k];});}
-function step(p){return p.unit==='kg'?0.5:1;}
+function stepOf(p){return p.unit==='kg'?0.5:1;}
+function niceDate(d){return d.getDate()+' '+MN[d.getMonth()]+' '+d.getFullYear();}
 
 /* ---------- view switching ---------- */
 function showView(v){
@@ -447,33 +598,142 @@ function showView(v){
 }
 function showStep(s){
   S.step=s;
-  $('sSignup').hidden=s!=='signup'; $('sOrder').hidden=s!=='order'; $('sDone').hidden=s!=='done';
+  ['land','wiz','order','done'].forEach(function(k){var el={land:'sLand',wiz:'sWiz',order:'sOrder',done:'sDone'}[k];$(el).hidden=k!==s;});
+  window.scrollTo(0,0);
+}
+function wiz(n){
+  ['w1','w2','w3'].forEach(function(id,i){$(id).hidden=(i+1)!==n;});
+  var bars=document.querySelectorAll('.prog .bars i');for(var i=0;i<3;i++)bars[i].classList.toggle('on',i<n);
+  $('progT').textContent='Step '+n+' of 3';
   window.scrollTo(0,0);
 }
 
-/* ---------- chef: sign-up ---------- */
-$('signupForm').addEventListener('submit',function(e){
-  e.preventDefault();
-  var b=$('fBiz').value.trim(),c=$('fContact').value.trim(),p=$('fPost').value.trim(),err=$('signupErr');
-  if(!b||!c||!p){err.textContent='Please fill in all three fields so Rex Down knows where to deliver.';err.hidden=false;return;}
-  if(!/^[A-Za-z]{1,2}\d{1,2}[A-Za-z]?\s?\d?[A-Za-z]{0,2}$/.test(p)){err.textContent='That postcode does not look right. Try something like PL4 0LH.';err.hidden=false;return;}
-  err.hidden=true;
-  var acc={id:'a'+Date.now(),biz:b,contact:c,pc:p.toUpperCase(),status:'pending',fresh:true};
-  ACCOUNTS.unshift(acc); S.account=acc; startOrdering();
+/* ---------- step 1: find your business ---------- */
+function openWizard(){showStep('wiz');wiz(1);setTimeout(function(){$('coQ').focus({preventScroll:true});},50);}
+$('heroCta').addEventListener('click',openWizard);
+$('closeCta').addEventListener('click',openWizard);
+var sTimer=null,sSeq=0;
+function resMsg(t,extra){var r=$('coRes');r.hidden=false;r.innerHTML='<li class="msg">'+t+(extra||'')+'</li>';}
+var MANUAL_BTN=' <button type="button" class="link" data-manual style="padding:0">Enter details manually</button>';
+$('coQ').addEventListener('input',function(){
+  clearTimeout(sTimer);var q=this.value.trim();sSeq++;
+  $('coCard').hidden=true;S.co=null;
+  if(q.length<3){$('coRes').hidden=true;return;}
+  sTimer=setTimeout(function(){doSearch(q);},300);
 });
-$('heroCta').addEventListener('click',function(){$('signupForm').scrollIntoView({behavior:'smooth',block:'center'});setTimeout(function(){$('fBiz').focus({preventScroll:true});},500);});
+function doSearch(q){
+  var my=++sSeq;resMsg('Searching Companies House...');
+  fetch('/api/companies?q='+encodeURIComponent(q)).then(function(r){if(!r.ok)throw new Error('x');return r.json();}).then(function(list){
+    if(my!==sSeq)return;
+    if(!Array.isArray(list))throw new Error('x');
+    if(!list.length){resMsg('No company found for that name. Try fewer words, or',MANUAL_BTN);return;}
+    S.results=list;
+    $('coRes').innerHTML=list.map(function(c,i){var dead=c.status&&c.status!=='Active';
+      return '<li><button type="button" data-pick="'+i+'"'+(dead?' disabled':'')+'><b>'+esc(c.name)+(dead?' ('+esc(c.status.toLowerCase())+')':'')+'</b><span class="n">No. '+esc(c.number)+'</span><span class="a">'+esc(c.address)+'</span></button></li>';}).join('');
+    $('coRes').hidden=false;
+  }).catch(function(){if(my===sSeq)resMsg('Search is busy.',MANUAL_BTN);});
+}
+$('coRes').addEventListener('click',function(e){
+  if(e.target.closest('[data-manual]')){goManual();return;}
+  var b=e.target.closest('button[data-pick]');if(!b)return;
+  pick(S.results[+b.dataset.pick]);
+});
+function pick(c){
+  S.co={name:c.name,number:c.number,address:c.address,status:c.status||'Active',incorporated:(c.meta||'').replace(/^Incorporated on\s*/i,'')};
+  $('coRes').hidden=true;$('coQ').value=c.name;
+  showCard(true);
+  var num=c.number;
+  fetch('/api/company?number='+encodeURIComponent(num)).then(function(r){return r.ok?r.json():{};}).then(function(p){
+    if(!S.co||S.co.number!==num)return;
+    if(p&&p.number){S.co.address=p.address||S.co.address;S.co.status=p.status||S.co.status;S.co.incorporated=p.incorporated||S.co.incorporated;S.co.type=p.type||'';if(p.name)S.co.name=p.name;}
+    showCard(false);
+  }).catch(function(){if(S.co)showCard(false);});
+}
+function showCard(loading){
+  var c=S.co;$('coCard').hidden=false;
+  $('coName').textContent=c.name;$('coNo').textContent=c.number;
+  var act=/^active/i.test(c.status);
+  $('coSt').innerHTML='<span class="'+(act?'ok':'bad')+'">'+esc(c.status||'Active')+'</span>';
+  $('coInc').textContent=c.incorporated||(loading?'Checking...':'-');
+  $('coAddr').textContent=c.address||(loading?'Checking...':'-');
+  $('w1next').disabled=!act;
+}
+$('coClear').addEventListener('click',function(){S.co=null;$('coCard').hidden=true;$('coQ').value='';$('coQ').focus();});
+function goManual(){S.manual=true;$('w1search').hidden=true;$('w1manual').hidden=false;$('mBiz').focus();}
+$('toManual').addEventListener('click',goManual);
+$('toSearch').addEventListener('click',function(){S.manual=false;$('w1manual').hidden=true;$('w1search').hidden=false;$('coQ').focus();});
+$('w1next').addEventListener('click',function(){
+  if(!S.co)return;
+  S.draft={biz:S.co.name,number:S.co.number,incorporated:S.co.incorporated,address:S.co.address,contact:''};
+  toStep2();
+});
+$('mNext').addEventListener('click',function(){
+  var b=$('mBiz').value.trim(),n=$('mName').value.trim(),a=$('mAddr').value.trim(),err=$('mErr');
+  if(!b||!n||!a){err.textContent='Please fill in your business name, your name and the address.';err.hidden=false;return;}
+  err.hidden=true;S.draft={biz:b,number:'',address:a,contact:n};toStep2();
+});
+function toStep2(){
+  var d=S.draft;
+  $('kName').value=d.contact||$('kName').value;$('kAddr').value=d.address;
+  $('w2sub').textContent='A few details so Rex Down can deliver to '+d.biz+'.';
+  renderChips();wiz(2);
+}
 $('demoReturning').addEventListener('click',function(){
-  S.account={id:'ret',biz:'The Harbour Lantern',contact:'Sam, 07700 900123',pc:'PL4 0LB',status:'approved'};
-  startOrdering(); });
-function startOrdering(){
-  S.cart={}; renderProducts(); renderAgain(); renderSummary();
-  $('pendingBanner').hidden=S.account.status==='approved';
-  $('orderH').textContent=S.account.biz;
-  showStep('order'); }
+  S.account={id:'ret',biz:'The Harbour Lantern',number:'',contact:'Sam',mobile:'07700 900123',pc:'PL4 0LB',days:[],status:'approved'};
+  startOrdering(false);
+});
 
-/* ---------- chef: ordering ---------- */
+/* ---------- step 2: your kitchen ---------- */
+var WD=['Mon','Tue','Wed','Thu','Fri','Sat'],BUYS=['Fresh fish','Shellfish','Smoked','Frozen'];
+function renderChips(){
+  $('kDays').innerHTML=WD.map(function(d){return '<button type="button" data-d="'+d+'" aria-pressed="'+(S.kDays.indexOf(d)>=0)+'">'+d+'</button>';}).join('');
+  $('kBuys').innerHTML=BUYS.map(function(d){return '<button type="button" data-b="'+d+'" aria-pressed="'+(S.kBuys.indexOf(d)>=0)+'">'+d.toLowerCase().replace(/^./,function(c){return c.toUpperCase();})+'</button>';}).join('');
+}
+function toggle(arr,v){var i=arr.indexOf(v);if(i>=0)arr.splice(i,1);else arr.push(v);}
+$('kDays').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;toggle(S.kDays,b.dataset.d);renderChips();});
+$('kBuys').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;toggle(S.kBuys,b.dataset.b);renderChips();});
+document.addEventListener('click',function(e){var b=e.target.closest('[data-back]');if(b)wiz(+b.dataset.back);});
+$('w2next').addEventListener('click',function(){
+  var n=$('kName').value.trim(),m=$('kMob').value.trim(),a=$('kAddr').value.trim(),err=$('kErr');
+  if(!n||!a){err.textContent='Please add your name and a delivery address.';err.hidden=false;return;}
+  if(m.replace(/\D/g,'').length<10){err.textContent='That mobile number looks short. Try something like 07700 900123.';err.hidden=false;return;}
+  err.hidden=true;
+  var d=S.draft;d.contact=n;d.mobile=m;d.delivery=a;d.pc=findPc(a)||findPc(d.address);d.days=S.kDays.slice();d.buys=S.kBuys.slice();d.spend=$('kSpend').value;
+  $('parties').textContent='Between Rex Down Wholesale Fish Merchants, Plymouth, and '+d.biz+(d.number?' (company number '+d.number+')':'')+'.';
+  $('agreeCo').textContent=d.biz;$('sName').value='';$('sigPrev').textContent='';$('sAgree').checked=false;checkSign();
+  wiz(3);
+});
+
+/* ---------- step 3: sign ---------- */
+function checkSign(){
+  var ok=$('sName').value.trim().length>=3&&$('sAgree').checked;
+  $('signBtn').disabled=!ok;
+  $('signHint').textContent=ok?'Signing opens your account straight away.':'Type your name and tick the box to sign.';
+}
+$('sName').addEventListener('input',function(){$('sigPrev').textContent=this.value;checkSign();});
+$('sAgree').addEventListener('change',checkSign);
+$('signBtn').addEventListener('click',function(){
+  var d=S.draft;
+  var acc={id:'a'+Date.now(),biz:d.biz,number:d.number,contact:d.contact,mobile:d.mobile,pc:d.pc,address:d.delivery,days:d.days,buys:d.buys,spend:d.spend,
+    signedBy:$('sName').value.trim(),signedAt:'Today '+('0'+new Date().getHours()).slice(-2)+':'+('0'+new Date().getMinutes()).slice(-2),status:'pending',fresh:true};
+  ACCOUNTS.unshift(acc);S.account=acc;updateCount();startOrdering(true);
+});
+function startOrdering(isNew){
+  S.cart={};
+  var want=(S.account.days||[]).map(function(x){return x;});
+  var first=DAYS.filter(function(d){return want.indexOf(DN[d.getDay()])>=0;})[0];
+  S.day=iso(first||DAYS[0]);
+  renderProducts();renderAgain();renderSummary();
+  $('okBar').hidden=!isNew;
+  if(isNew)$('okTxt').textContent='Account opened for '+S.account.biz+'. Rex Down will confirm within the hour.';
+  $('orderH').textContent=S.account.biz;
+  showStep('order');
+}
+$('okClose').addEventListener('click',function(){$('okBar').hidden=true;});
+
+/* ---------- ordering ---------- */
 function renderAgain(){
-  $('againList').innerHTML=LAST_WEEK.map(function(l){return '<li>'+fmtQ(l[1])+' '+esc(l[2])+' '+esc(l[0])+' <span style="color:#8a93ad">- '+esc(l[3].toLowerCase())+'</span></li>';}).join('');
+  $('againList').innerHTML=LAST_WEEK.map(function(l){var p=byName(l[0]);return '<li>'+fmtQ(l[1])+' '+esc(l[2])+' '+esc(p?p.disp:l[0])+(l[3]!=='As supplied'&&l[3]!=='As it comes'?' <span style="color:#9aa4d8">- '+esc(l[3].toLowerCase())+'</span>':'')+'</li>';}).join('');
 }
 function renderProducts(){
   var h='';
@@ -484,36 +744,28 @@ function renderProducts(){
   });
   $('products').innerHTML='<nav class="chips" aria-label="Product groups">'+GROUPS.map(function(g){return '<a href="#g-'+g.id+'">'+g.name+'</a>';}).join('')+'</nav>'+h;
 }
-var ICON={
- fresh:'<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12c3-4.5 8-6 12.5-4 2 .9 4 2.5 5 4-1 1.5-3 3.1-5 4-4.500 2-9.500.5-12.500-4z"/><path d="M20 12l2-3v6zM7 10.500v.01"/></svg>',
- shell:'<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20c-5 0-8-3-8-7 0-3 3-7 8-9 5 2 8 6 8 9 0 4-3 7-8 7z"/><path d="M12 4v16M8 6.500c-1 4-1 9 1 13.500M16 6.500c1 4 1 9-1 13.500"/></svg>',
- smoked:'<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 20c-2-2 2-3 0-5.500s2-3.500 0-6M13 20c-2-2 2-3 0-5.500s2-3.500 0-6M18 20c-2-2 2-3 0-5.500s2-3.500 0-6"/></svg>',
- frozen:'<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M4.200 7.500l15.600 9M4.200 16.500l15.600-9M9.500 4.500L12 6.500l2.500-2M9.500 19.500l2.500-2 2.500 2"/></svg>'};
 function prodHtml(p){
   var c=S.cart[p.id],on=c&&c.q>0;
-  var meta='<span class="meta"><b>Example</b> '+money(p.price,p.unit)+(p.tag?' &middot; '+esc(p.tag):'')+'</span>';
-  var h='<div class="prod'+(on?' on':'')+'" id="p-'+p.id+'"><div class="row"><div class="lead"><span class="ico" aria-hidden="true">'+ICON[p.g.id]+'</span><div><div class="nm">'+esc(p.name)+'</div>'+meta+'</div></div>';
-  if(!on)h+='<button class="add" type="button" data-add="'+p.id+'" aria-label="Add '+esc(p.name)+'">Add</button>';
-  else h+='<div class="step"><button type="button" data-dec="'+p.id+'" aria-label="Fewer '+esc(p.name)+'">&minus;</button><output>'+fmtQ(c.q)+'</output><button type="button" data-inc="'+p.id+'" aria-label="More '+esc(p.name)+'">+</button></div>';
+  var h='<div class="prod" id="p-'+p.id+'"><div class="row"><div><div class="nm">'+esc(p.disp)+'</div>'+(p.detail?'<div class="dt">'+esc(p.detail)+'</div>':'')+'<div class="pr">Example '+money(p.price,p.unit)+', set by you</div></div>';
+  if(!on)h+='<button class="add" type="button" data-add="'+p.id+'" aria-label="Add '+esc(p.disp)+'">Add</button>';
+  else h+='<div class="step"><button type="button" data-dec="'+p.id+'" aria-label="Fewer '+esc(p.disp)+'">&minus;</button><output>'+fmtQ(c.q)+' '+p.unit+'</output><button type="button" data-inc="'+p.id+'" aria-label="More '+esc(p.disp)+'">+</button></div>';
   h+='</div>';
-  if(on){
-    var us=['kg','each','box'].map(function(u){return '<option'+(u===c.u?' selected':'')+'>'+u+'</option>';}).join('');
+  if(on&&p.g.prep.length>1){
     var ps=p.g.prep.map(function(x){return '<option'+(x===c.p?' selected':'')+'>'+x+'</option>';}).join('');
-    h+='<div class="opts">'+(p.g.prep.length>1?'<p class="lab">Prepared as you like it</p>':'')+'<select data-unit="'+p.id+'" aria-label="Unit">'+us+'</select><select data-prep="'+p.id+'" aria-label="Prepared as you like it"'+(p.g.prep.length<2?' disabled':'')+'>'+ps+'</select></div>';
+    h+='<label class="prep"><span>Prepared</span><select data-prep="'+p.id+'" aria-label="How would you like '+esc(p.disp)+' prepared">'+ps+'</select></label>';
   }
   return h+'</div>';
 }
 function refreshProd(id,pop){var el=$('p-'+id);var t=document.createElement('div');t.innerHTML=prodHtml(P[id]);var n=t.firstChild;if(pop)n.classList.add('pop');el.replaceWith(n);renderSummary(pop?id:null);}
 $('products').addEventListener('click',function(e){
   var t=e.target.closest('button');if(!t)return;var id=t.dataset.add||t.dataset.inc||t.dataset.dec;if(!id)return;var p=P[id];
-  if(t.dataset.add){S.cart[id]={q:p.unit==='kg'?1:1,u:p.unit,p:p.g.prep[0]};}
-  else if(t.dataset.inc){S.cart[id].q+=step({unit:S.cart[id].u});}
-  else if(t.dataset.dec){S.cart[id].q-=step({unit:S.cart[id].u});if(S.cart[id].q<=0)delete S.cart[id];}
+  if(t.dataset.add){S.cart[id]={q:1,u:p.unit,p:p.g.prep[0]};}
+  else if(t.dataset.inc){S.cart[id].q+=stepOf(p);}
+  else if(t.dataset.dec){S.cart[id].q-=stepOf(p);if(S.cart[id].q<=0)delete S.cart[id];}
   refreshProd(id,!!t.dataset.add||!!t.dataset.inc);
 });
 $('products').addEventListener('change',function(e){
   var t=e.target;
-  if(t.dataset.unit){var c=S.cart[t.dataset.unit];c.u=t.value;if(c.u!=='kg')c.q=Math.max(1,Math.round(c.q));refreshProd(t.dataset.unit);}
   if(t.dataset.prep){S.cart[t.dataset.prep].p=t.value;renderSummary();}
 });
 $('againBtn').addEventListener('click',function(){
@@ -525,12 +777,12 @@ $('againBtn').addEventListener('click',function(){
 function renderSummary(flashId){
   var it=Object.keys(S.cart).filter(function(k){return S.cart[k].q>0;});
   var n=it.length;
-  var h=n?'<ul class="sumlist">'+it.map(function(k){var c=S.cart[k],p=P[k];return '<li'+(k===flashId?' class="flash"':'')+'><span>'+esc(p.name)+'</span><span>'+fmtQ(c.q)+' '+c.u+(c.p!=='As supplied'&&c.p!=='As it comes'?'<br>'+esc(c.p.toLowerCase()):'')+'</span></li>';}).join('')+'</ul>':'<p class="empty">Nothing added yet. Tap Add on a product, or use Order again.</p>';
+  var h=n?'<ul class="sumlist">'+it.map(function(k){var c=S.cart[k],p=P[k];return '<li'+(k===flashId?' class="flash"':'')+'><span>'+esc(p.disp)+'</span><span>'+fmtQ(c.q)+' '+c.u+(c.p!=='As supplied'&&c.p!=='As it comes'?'<br>'+esc(c.p.toLowerCase()):'')+'</span></li>';}).join('')+'</ul>':'<p class="empty">Nothing added yet. Tap Add on a product, or use Order again.</p>';
   $('sum').innerHTML=h;
   if(flashId){var st=$('stickyT');st.classList.remove('bump');void st.offsetWidth;st.classList.add('bump');}
-  $('stickyT').textContent=n?n+(n===1?' item':' items')+' in your order':'No items yet';
+  $('stickyT').textContent=n?n+(n===1?' item':' items'):'No items yet';
   var d=dayFromIso(S.day);
-  $('delivTo').textContent='Delivery '+DN[d.getDay()]+' to '+(S.account?outward(S.account.pc):'')+'. Order by [your cut-off] for next-day delivery.';
+  $('delivTo').textContent='Delivery '+DN[d.getDay()]+' to '+(S.account?outward(S.account.pc||''):'')+'.';
   $('days').innerHTML=DAYS.map(function(d){var s=iso(d);return '<button type="button" data-day="'+s+'" aria-pressed="'+(s===S.day)+'">'+DN[d.getDay()]+'<small>'+d.getDate()+' '+MN[d.getMonth()]+'</small></button>';}).join('');
 }
 $('days').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;S.day=b.dataset.day;renderSummary();});
@@ -544,12 +796,12 @@ $('sendBtn').addEventListener('click',function(){
   setTimeout(function(){btn.classList.remove('sending');btn.textContent='Send order';finish();},800);
   function finish(){
   var list=Object.keys(S.cart).filter(function(k){return S.cart[k].q>0;}).map(function(k){var c=S.cart[k];return {n:P[k].name,q:c.q,u:c.u,p:c.p};});
-  var id='n'+Date.now();
-  ORDERS.unshift({id:id,cust:S.account.biz,pc:outward(S.account.pc),day:S.day,items:list,note:$('note').value.trim(),fresh:true});
+  var id='n'+Date.now(),pc=outward(S.account.pc||'');
+  ORDERS.unshift({id:id,cust:S.account.biz,pc:pc,day:S.day,items:list,note:$('note').value.trim(),fresh:true});
   var d=dayFromIso(S.day),dn=DN[d.getDay()];
   $('doneH').textContent='Rex Down has your order';
-  $('doneP').textContent='Delivery '+dn+' '+d.getDate()+' '+MN[d.getMonth()]+' to '+outward(S.account.pc)+'.';
-  $('doneList').innerHTML=list.map(function(l){return '<li><span>'+esc(l.n)+'</span><span>'+fmtQ(l.q)+' '+l.u+(l.p!=='As supplied'&&l.p!=='As it comes'?', '+esc(l.p.toLowerCase()):'')+'</span></li>';}).join('');
+  $('doneP').textContent='Delivery '+dn+' '+d.getDate()+' '+MN[d.getMonth()]+(pc?' to '+pc:'')+'.';
+  $('doneList').innerHTML=list.map(function(l){var p=byName(l.n);return '<li><span>'+esc(p?p.disp:l.n)+'</span><span>'+fmtQ(l.q)+' '+l.u+(l.p!=='As supplied'&&l.p!=='As it comes'?', '+esc(l.p.toLowerCase()):'')+'</span></li>';}).join('');
   $('note').value='';
   rexDay=S.day; updateCount(); showStep('done'); $('doneH').parentNode.classList.remove('rise');void $('doneH').offsetWidth;$('doneH').parentNode.classList.add('rise');
   }
@@ -573,7 +825,6 @@ function renderRex(){
   $('rdSub').textContent=list.length+(list.length===1?' order for ':' orders for ')+lab(d)+', sorted by delivery run.';
   $('printMeta').textContent='Rex Down Fish Merchants - delivery run sheet for '+lab(d);
   document.querySelector('.rd-head h1').textContent=rexDay===todayIso?"Today's orders":'Orders for '+lab(d);
-  /* runs */
   var by={};list.forEach(function(o){var r=runFor(o.pc);(by[r]=by[r]||[]).push(o);});
   var h='';
   RUNS.forEach(function(r){
@@ -587,7 +838,6 @@ function renderRex(){
     h+='</div>';
   });
   $('runs').innerHTML=h||'<div class="card">No orders for this day yet.</div>';
-  /* picking */
   var tot={};
   list.forEach(function(o){o.items.forEach(function(i){var k=i.n+'|'+i.u;var t=tot[k]=tot[k]||{n:i.n,u:i.u,q:0,pr:{}};t.q+=i.q;var pk=i.p;if(pk!=='As supplied'&&pk!=='As it comes')t.pr[pk]=(t.pr[pk]||0)+i.q;});});
   var order={};GROUPS.forEach(function(g,gi){g.items.forEach(function(it,i){order[it[0]]=gi*100+i;});});
@@ -596,16 +846,19 @@ function renderRex(){
     var pr=Object.keys(t.pr).map(function(k){return fmtQ(t.pr[k])+' '+k.toLowerCase();}).join(', ');
     return '<tr><td class="chk"><input type="checkbox" aria-label="Picked '+esc(t.n)+'" data-pk="'+ix+'"></td><td>'+esc(t.n)+(pr?'<small>'+esc(pr)+'</small>':'')+'</td><td>'+fmtQ(t.q)+' '+t.u+'</td></tr>';
   }).join('')||'<tr><td colspan="3" class="small-note">Nothing to pick yet.</td></tr>';
-  /* accounts */
   var pend=ACCOUNTS.filter(function(a){return a.status==='pending';});
   $('accCard').hidden=false;
-  $('accList').innerHTML=pend.length?pend.map(function(a){return '<div class="acc"><div><b>'+esc(a.biz)+(a.fresh?'<span class="new">New</span>':'')+'</b><span>'+esc(a.contact)+' &middot; '+esc(a.pc)+'</span></div><button class="btn small" type="button" data-ap="'+a.id+'">Approve</button></div>';}).join(''):'<p class="small-note" style="margin:0">All accounts approved. New sign-ups will appear here.</p>';
+  $('accList').innerHTML=pend.length?pend.map(function(a){
+    return '<div class="acc"><div><b>'+esc(a.biz)+(a.fresh?'<span class="new">New</span>':'')+'</b>'+
+      '<span class="co-no">'+(a.number?'Company No. '+esc(a.number):'Sole trader, no company number')+'</span>'+
+      '<span>'+esc(a.contact)+' &middot; '+esc(a.mobile||'')+(a.pc?' &middot; '+esc(outward(a.pc)):'')+'</span>'+
+      '<span>Signed by '+esc(a.signedBy||a.contact)+(a.signedAt?', '+esc(a.signedAt):'')+'</span></div>'+
+      '<button class="btn small" type="button" data-ap="'+a.id+'">Approve</button></div>';}).join(''):'<p class="small-note" style="margin:0">All accounts approved. New sign-ups will appear here.</p>';
   updateCount();
 }
 $('accList').addEventListener('click',function(e){
   var b=e.target.closest('button[data-ap]');if(!b)return;
   var a=ACCOUNTS.filter(function(x){return x.id===b.dataset.ap;})[0];a.status='approved';a.fresh=false;
-  if(S.account&&S.account.id===a.id){S.account.status='approved';$('pendingBanner').hidden=true;}
   var row=b.closest('.acc');row.innerHTML='<div><b>'+esc(a.biz)+'</b></div><span class="approved">Approved</span>';
   setTimeout(renderRex,900);
 });
